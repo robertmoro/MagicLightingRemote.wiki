@@ -6,5 +6,6 @@ This project lets you control a Remote Lighting RGB LED light using a PC and an 
 
 and hardware:
 * An Arduino with some extra parts and a [3D-printed enclosure](http://www.thingiverse.com/thing:471464)
+* and the [light itself](https://www.google.nl/#q=Magic+Lighting+rgb+led+light) ofcourse
 
 You find the code in the repository and the hardware description in this Wiki
