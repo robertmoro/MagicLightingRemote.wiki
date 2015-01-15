@@ -1,5 +1,7 @@
 Welcome to the MagicLightingRemote wiki!
 
+![Arduino nano enclosure](http://thingiverse-production.s3.amazonaws.com/renders/91/7b/58/1b/9f/IMG_3533_preview_featured.jpg)
+
 This project lets you control a Remote Lighting RGB LED light using a PC and an Arduino next to the standard remote control. I personally used it to create a status light for our teams Cruise Control build server. The project consists of software:
 * a Windows PC console application
 * Arduino code  
