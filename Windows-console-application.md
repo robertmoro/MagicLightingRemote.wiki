@@ -5,5 +5,5 @@ The console application is written in C#. The solution consists of three project
 * MagicLightingRemoteConsole
 * MagicLightingRemoteCoreUnitTests
 
-**MagicLightingRemoteCore**
+**MagicLightingRemoteCore**  
 The Core of the application 
