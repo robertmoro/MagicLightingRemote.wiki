@@ -9,6 +9,6 @@ This project lets you control a Magic Lighting RGB LED light using a PC and an A
 and hardware:
 * an Arduino nano with some extra parts and a [3D-printed enclosure](http://www.thingiverse.com/thing:471464)
 * [the light itself](http://www.banggood.com/E27-10W-16-Color-Change-RGB-LED-Ball-Bulbs-85-265V-IR-Remote-p-85781.html)
-* [others will probably also do](https://www.google.nl/#q=Magic+Lighting+rgb+led+light) of course
+* [similar lights might also work](https://www.google.nl/#q=Magic+Lighting+rgb+led+light)
 
 You find the code in the repository and the hardware description in this Wiki
