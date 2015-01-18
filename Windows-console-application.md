@@ -10,16 +10,7 @@ Type the name of the application to on the console to see all possible arguments
 
 ## Technical details
 The console application is written in C#. The solution consists of three projects:
-* MagicLightingRemoteCore
-* MagicLightingRemoteConsole
-* MagicLightingRemoteCoreUnitTests
-
-### MagicLightingRemoteCore
-The Core of the application. You can use this project/DLL to write your own application.
-
-### MagicLightingRemoteConsole
-A small layer that allows you to use the core from the commandline.
-
-### MagicLightingRemoteCoreUnitTests
-Unit tests to test the core project of the solution.
+* MagicLightingRemoteCore - The Core of the application. You can use this project/DLL to write your own application.
+* MagicLightingRemoteConsole - A small layer that allows you to use the core from the commandline.
+* MagicLightingRemoteCoreUnitTests - Unit tests to test the core project of the solution.
 
