@@ -14,3 +14,5 @@ The console application is written in C#. The solution consists of three project
 * MagicLightingRemoteConsole - A small layer that allows you to use the core from the commandline.
 * MagicLightingRemoteCoreUnitTests - Unit tests to test the core project of the solution.
 
+# Core API
+....
