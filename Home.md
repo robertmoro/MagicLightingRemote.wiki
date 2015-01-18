@@ -6,7 +6,7 @@ This project lets you control a Magic Lighting RGB LED light using a PC and an A
 The remote control to emulate.
 
 ![Arduino nano enclosure](http://thingiverse-production.s3.amazonaws.com/renders/91/7b/58/1b/9f/IMG_3533_preview_featured.jpg)   
-The arduino programmed as magic remote control in a nice 3D-printed enclosure.
+An Arduino Nano programmed as Magic Remote Control in a nice 3D-printed enclosure.
 
 The project consists of software:
 * a Windows PC console application
