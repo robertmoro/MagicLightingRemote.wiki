@@ -1,4 +1,3 @@
-# Windows console application
 The Windows console application is used to emulate all buttons of the Magic Lighting remote control.
 
 Example to change the color of the light to red:  
