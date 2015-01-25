@@ -1,0 +1,5 @@
+[Home](https://github.com/rjjmoro/MagicLightingRemote/wiki)
+[Windows Console Application](https://github.com/rjjmoro/MagicLightingRemote/wiki/Windows-console-application)
+[Arduino code](https://github.com/rjjmoro/MagicLightingRemote/wiki/Arduino-code)
+[Arduino shield](https://github.com/rjjmoro/MagicLightingRemote/wiki/Hardware)
+[3D printed enclosure](https://github.com/rjjmoro/MagicLightingRemote/wiki/Hardware)
