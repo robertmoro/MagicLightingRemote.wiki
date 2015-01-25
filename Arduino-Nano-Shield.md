@@ -8,7 +8,7 @@ Parts you need for the shield:
 * Right-angle male header connector
 * Female header connector
 
-Parts for the 3D-printed enclosure
+Parts for the 3D-printed enclosure:
 * 5 mm LED holder (Chrome Finish)
 * 4x M2 x 20 mm bolts and nuts
 
