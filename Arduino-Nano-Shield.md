@@ -32,4 +32,4 @@ To make sure that the shield can only be mounted in one way, cut the pin between
 
 ![The LED](https://lh6.googleusercontent.com/-62N81HLRBZQ/VMTtPwoXYJI/AAAAAAAAAp8/f9AQngQtJq4/w1024-h823-no/IMG_3516_display_large.jpg)
 
-You can solder the LED to the shield or use some cable like in the image if you want to use an enclosure.
+You can solder the LED to the shield or use some cable like in the image if you want to use the 3D-printed enclosure.
