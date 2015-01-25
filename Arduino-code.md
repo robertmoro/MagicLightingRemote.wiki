@@ -1,4 +1,2 @@
 # Arduino code
-The Arduino code uses this library [Arduino-IRremote](https://github.com/shirriff/Arduino-IRremote) to translate the bytes into IR-signals.
-
-
+The Arduino code uses the [Arduino-IRremote](https://github.com/shirriff/Arduino-IRremote) library to translate the bytes into IR-signals. To program you Arduino Nano, download and install the [Arduino IDE](http://arduino.cc/en/Main/Software). Follow the instructions on the [Arduino-IRremote](https://github.com/shirriff/Arduino-IRremote) page to install the library. Get the Arduino code for this project from the repository. Build and upload the software to the Arduino.
