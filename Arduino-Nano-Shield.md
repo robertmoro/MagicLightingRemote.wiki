@@ -4,7 +4,7 @@ Parts you need for the shield:
 * BS170 FET
 * 100 ohm resistor 
 * Wire
-* Heat Shrink Tubing
+* Heat shrink tubing
 * Right-angle male header connector
 * Female header connector
 
