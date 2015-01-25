@@ -15,3 +15,7 @@ The enclosure with the Arduino Nano and LED inserted.
 ![Enclosure with Arduino Nano, LED and shield](https://lh3.googleusercontent.com/-BI80jJBkJrM/VMTtRfShVFI/AAAAAAAAApY/3FNW7oEIlb4/w1024-h938-no/IMG_3532_display_large.jpg)
 
 The enclosure with the Arduino Nano, and the LED connected to the shield. Now you can mount the top to the enclosure.
+
+![Closed enclosure](https://lh6.googleusercontent.com/-XxD1yo9bklg/VMTtSXd3ucI/AAAAAAAAApE/C4fZghgSnlM/w1024-h607-no/IMG_3542_display_large.jpg)
+
+The ready enclosure with a short USB cable to connect it the a PC. The text on the enclosure is not in the model file. It was added using [Tinkercad](www.tinkercad.com). You can import the STL-file of the top and add the characters.
