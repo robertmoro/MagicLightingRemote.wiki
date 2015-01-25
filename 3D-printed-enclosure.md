@@ -14,4 +14,4 @@ The enclosure with the Arduino Nano and LED inserted.
 
 ![Enclosure with Arduino Nano, LED and shield](https://lh3.googleusercontent.com/-BI80jJBkJrM/VMTtRfShVFI/AAAAAAAAApY/3FNW7oEIlb4/w1024-h938-no/IMG_3532_display_large.jpg)
 
-The enclosure with the Arduino Nano, LED and shield inserted. Now you can add the top of the enclosure.
+The enclosure with the Arduino Nano, and the LED connected to the shield. Now you can mount the top to the enclosure.
