@@ -1,7 +1,7 @@
 Parts you need for the shield:
 * Small piece of [perfboard](http://en.wikipedia.org/wiki/Perfboard) (I used 6 x 7 holes)
 * 5 mm IR LED
-* BS170 fet
+* BS170 FET
 * 100 ohm resistor 
 * Wire
 * Heat Shrink Tubing
