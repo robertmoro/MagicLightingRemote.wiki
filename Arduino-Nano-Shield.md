@@ -15,9 +15,11 @@ The schematic is quite simple and straightforward.
 
 ![The Arduino Nano shield](https://lh6.googleusercontent.com/-6wGpGJscyZI/VMTtQJ86DEI/AAAAAAAAAoI/fMAGeB67Mxk/w1024-h935-no/IMG_3524_display_large.jpg)
 
+The Arduino Nano shield visible from the backside. The black dot marks the GND-connection for the LED.
+
 ![](https://lh3.googleusercontent.com/-VvStnALwA64/VMTtQIvqmgI/AAAAAAAAAoQ/wjucQXlUgMw/w921-h885-no/IMG_3519_display_large.jpg)
 
-The Arduino Nano shield visible from both side. Take note how the FET is placed. The black dot marks the GND-connection for the LED.
+The Arduino Nano shield visible from the front. Take note how the FET is placed.
 
 ![The BS170 FET](https://lh5.googleusercontent.com/-UQ3ygMRUt7w/VMTtTjVCvBI/AAAAAAAAApM/bvVAcgPiSE4/w849-h372-no/bs170_display_large.jpg)
 
