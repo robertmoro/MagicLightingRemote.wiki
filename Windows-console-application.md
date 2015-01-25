@@ -11,7 +11,7 @@ Type the name of the application to on the console to see all possible colors an
 The console application is written in C#. The solution consists of three projects:
 * MagicLightingRemoteCore - The Core of the application. You can use this project/DLL to write your own application.
 * MagicLightingRemoteConsole - A small layer that allows you to use the core from the command line.
-* MagicLightingRemoteCoreUnitTests - Unit tests to test the core project of the solution. You can also use this code as a reference on how to use the core DLL.
+* MagicLightingRemoteCoreUnitTests - Unit tests to test the core project of the solution.
 
 ## Core API
 Use static method `SendColorCode(MagicColor colorCode, string portName = null)` of class `ArduinoCommunication` to emulate one of the buttons of the remote control and send the command to the light. Use one of the static properties on class `MagicColors` to get a value for the first argument. For example: `MagicColors.Blue`. The optional second argument `portName` is port first used to communicate with the Arduino. The software finds out on which port the Arduino is connected. No configuration is necessary. After successful communication between PC and Arduino the used port is stored in the static property `PortName` of class `ArduinoCommunication`. You can use this value for the time you use the `SendColorCode` method.
