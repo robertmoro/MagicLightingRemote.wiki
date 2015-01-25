@@ -7,7 +7,7 @@ Parts you need for the shield:
 * Heat shrink tubing
 * Right-angle male header connector
 * Female header connector
-* 5mm LED holder (Chrome Finish) when you use the enclosure
+* 5mm LED holder (Chrome Finish) when you use the 3D-printed enclosure
 
 
 ![The Arduino Nano shield schematic](https://lh4.googleusercontent.com/-5LNYKUfZyLk/VMTtSpRHeYI/AAAAAAAAApA/mBMZeMGa3S8/w238-h314-no/LED_driver_display_large.jpg)
