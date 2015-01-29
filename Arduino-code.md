@@ -5,4 +5,4 @@ When you receive the following error during code compilation:
     In file included from Arduino.ino:17:
     MagicRemoteIrCommunication.h:12: error: 'IRsend' does not name a type
 
-You must remove the folder `RobotIRremote` from `C:\Program Files (x86)\Arduino\libraries\`
+You must remove the folder `RobotIRremote` from `C:\Program Files\Arduino\libraries\` or `C:\Program Files (x86)\Arduino\libraries\`.
