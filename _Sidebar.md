@@ -2,4 +2,4 @@
   [Windows Console Application](https://github.com/rjjmoro/MagicLightingRemote/wiki/Windows-console-application)   
   [Program the Arduino](https://github.com/rjjmoro/MagicLightingRemote/wiki/Program-the-Arduino)   
   [Build the Arduino Nano Shield](https://github.com/rjjmoro/MagicLightingRemote/wiki/Build-the-Arduino-Nano-Shield)   
-  [3D printed enclosure](https://github.com/rjjmoro/MagicLightingRemote/wiki/3D-printed-enclosure)
+  [Build the 3D printed enclosure](https://github.com/rjjmoro/MagicLightingRemote/wiki/Build-the-3D-printed-enclosure)
