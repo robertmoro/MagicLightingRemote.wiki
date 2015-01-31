@@ -1,4 +1,4 @@
-The Windows console application is used to emulate all buttons of the Magic Lighting remote control.
+The Windows console application is used to emulate all buttons of the Magic Lighting remote control. Connect the Arduino to an USB port and try the commands below.
 
 Example to change the color of the light to red:  
 `c:\>MagicLightingRemoteConsole red`  
