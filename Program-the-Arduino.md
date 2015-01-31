@@ -11,7 +11,7 @@ When you receive the following error during code compilation:
 You must remove the folder `RobotIRremote` from `C:\Program Files\Arduino\libraries\` or `C:\Program Files (x86)\Arduino\libraries\`.  
 
 ## 2. Using the precompiled HEX file
-Instead of following the steps above, you can also directly upload the precompiled HEX file to the Arduino (ATmega328). Use the command line tool [AvrDude](http://www.nongnu.org/avrdude/) for that. There is a GUI wrapper available for AvrDude: [XLoader](http://xloader.russemotto.com/).
+Instead of following the steps above, you can also directly upload the precompiled HEX file to the Arduino (ATmega328). Use the command line tool [AvrDude](http://www.nongnu.org/avrdude/) for that. There is a GUI wrapper available for AvrDude: [XLoader](http://xloader.russemotto.com/). Make sure to choose 'Duemilanove/Nano(ATmega328)' as the device.
 
 ## Alternative USB - serial port driver
 I bought my Arduino Nano from a Chinese store. Instead of using the [FT232R chip](http://www.ftdichip.com/Drivers/VCP.htm), it uses a CH340. You can download the driver from the website of the manufacturer:  
