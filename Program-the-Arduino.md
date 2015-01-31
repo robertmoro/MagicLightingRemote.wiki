@@ -10,7 +10,7 @@ When you receive the following error during code compilation:
 
 You must remove the folder `RobotIRremote` from `C:\Program Files\Arduino\libraries\` or `C:\Program Files (x86)\Arduino\libraries\`.  
 
-## 2. Upload of the precompiled HEX file
+## 2. Using the precompiled HEX file
 Instead of following the steps above, you can also directly upload the precompiled HEX file to the Arduino (ATmega328). Use the command line tool [AvrDude](http://www.nongnu.org/avrdude/) for that. There is a GUI wrapper available for AvrDude: [XLoader](http://xloader.russemotto.com/).
 
 ## Alternative USB - serial port driver
