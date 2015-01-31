@@ -1,6 +1,6 @@
-You can use the source code or HEX file to get the software on the Arduino.
+You can use the source code or HEX file to get the software on the Arduino. Below a description of both approaches:
 
-## Using the source and the Arduino IDE
+## 1. Using the source and the Arduino IDE
 The Arduino code uses the [Arduino-IRremote](https://github.com/shirriff/Arduino-IRremote) library to translate the bytes into IR-signals. To program you Arduino Nano, download and install the [Arduino IDE](http://arduino.cc/en/Main/Software). Follow the instructions on the [Arduino-IRremote](https://github.com/shirriff/Arduino-IRremote) page to install the library. Get the Arduino source code files for this project from the repository. Build and upload the software to the Arduino.  
 
 When you receive the following error during code compilation:   
@@ -10,7 +10,7 @@ When you receive the following error during code compilation:
 
 You must remove the folder `RobotIRremote` from `C:\Program Files\Arduino\libraries\` or `C:\Program Files (x86)\Arduino\libraries\`.  
 
-## Upload of the HEX file
+## 2. Upload of the HEX file
 Instead of following the steps above, you can also directly upload the precompiled HEX file to the Arduino (ATmega328). Use the command line tool [AvrDude](http://www.nongnu.org/avrdude/) for that. There is a GUI wrapper available for AvrDude: [XLoader](http://xloader.russemotto.com/).
 
 ## Alternative USB - serial port driver
