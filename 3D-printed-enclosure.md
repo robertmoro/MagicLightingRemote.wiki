@@ -1,4 +1,4 @@
-Get the design of the enclosure from my [Thingiverse page](http://www.thingiverse.com/thing:471464). When you don't have a 3D-printer, you can use something like [3D-hubs](3dhubs.com) to print the design on a printer near you. Or order one on [my printer](https://www.3dhubs.com/den-haag/hubs/robert). Insert the parts in the order of the images below.
+Get the design of the enclosure from my [Thingiverse page](http://www.thingiverse.com/thing:471464). When you don't have a 3D-printer, you can use something like [3D hubs](https://www.3dhubs.com) to print the design on a printer near you. Or order one on [my printer](https://www.3dhubs.com/den-haag/hubs/robert). Insert the parts in the order of the images below.
 
 ![Empty enclosure](https://lh6.googleusercontent.com/-vhHzYGnlNoQ/VMTtQq9ZfaI/AAAAAAAAAoY/FY7IwoRk4yA/w1024-h907-no/IMG_3528_display_large.jpg)
 
