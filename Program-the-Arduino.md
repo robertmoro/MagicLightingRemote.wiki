@@ -12,5 +12,5 @@ You must remove the folder `RobotIRremote` from `C:\Program Files\Arduino\librar
 Instead of following the steps above, you can also directly upload the precompiled HEX file to the Arduino (ATmega328). Use the command line tool [AvrDude](http://www.nongnu.org/avrdude/) for that. There is a GUI wrapper available for AvrDude: [XLoader](http://xloader.russemotto.com/).
 
 ## USB - serial port driver
-I bought my Arduino Nano from a Chinese store and needed an alternative USB <-> serial port driver. Instead of using the FT232 chip, it uses and CH340. You can download the driver from the website of the manufacturer:  
+I bought my Arduino Nano from a Chinese store and needed an alternative USB <-> serial port driver. Instead of using the FT232 chip, it uses an CH340. You can download the driver from the website of the manufacturer:  
 [http://www.wch.cn/downloads.php?name=pro&proid=5](http://www.wch.cn/downloads.php?name=pro&proid=5)
