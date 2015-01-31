@@ -1,4 +1,4 @@
-## Using the IDE
+## Using the source and and the Arduino IDE
 The Arduino code uses the [Arduino-IRremote](https://github.com/shirriff/Arduino-IRremote) library to translate the bytes into IR-signals. To program you Arduino Nano, download and install the [Arduino IDE](http://arduino.cc/en/Main/Software). Follow the instructions on the [Arduino-IRremote](https://github.com/shirriff/Arduino-IRremote) page to install the library. Get the Arduino files for this project from the repository. Build and upload the software to the Arduino.  
 
 When you receive the following error during code compilation:   
@@ -8,9 +8,9 @@ When you receive the following error during code compilation:
 
 You must remove the folder `RobotIRremote` from `C:\Program Files\Arduino\libraries\` or `C:\Program Files (x86)\Arduino\libraries\`.  
 
-## Direct upload
+## Upload of the HEX file
 Instead of following the steps above, you can also directly upload the precompiled HEX file to the Arduino (ATmega328). Use the command line tool [AvrDude](http://www.nongnu.org/avrdude/) for that. There is a GUI wrapper available for AvrDude: [XLoader](http://xloader.russemotto.com/).
 
-## Driver
+## USB - serial port driver
 I bought my Arduino Nano from a Chinese store and needed an alternative USB <-> serial port driver. Instead of using the FT232 chip, it uses and CH340. You can download the driver from the website of the manufacturer:  
 [http://www.wch.cn/downloads.php?name=pro&proid=5](http://www.wch.cn/downloads.php?name=pro&proid=5)
