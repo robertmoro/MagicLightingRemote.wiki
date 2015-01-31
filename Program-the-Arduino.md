@@ -15,4 +15,5 @@ Instead of following the steps above, you can also directly upload the precompil
 
 ## Alternative USB - serial port driver
 I bought my Arduino Nano from a Chinese store. Instead of using the [FT232R chip](http://www.ftdichip.com/Drivers/VCP.htm), it uses a CH340. You can download the driver from the website of the manufacturer:  
-[http://www.wch.cn/downloads.php?name=pro&proid=5](http://www.wch.cn/downloads.php?name=pro&proid=5)
+[http://www.wch.cn/downloads.php?name=pro&proid=5](http://www.wch.cn/downloads.php?name=pro&proid=5)   
+[https://translate.google.com/translate?hl=en&sl=zh-CN&tl=en&u=http%3A%2F%2Fwww.wch.cn%2Fdownloads.php%3Fname%3Dpro%26proid%3D5&sandbox=1](Google translation)
