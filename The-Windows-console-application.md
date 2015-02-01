@@ -6,7 +6,7 @@ Example to change the color of the light to red:
 if you don't want any feedback, use '/q':  
 `c:\>MagicLightingRemoteConsole red /q`  
 
-Type the name of the application to on the console to see all possible colors and arguments.
+Type the name of the application on the console to see all possible color options and arguments.
 
 ## Technical details
 The console application is written in C#. The solution consists of three projects:
